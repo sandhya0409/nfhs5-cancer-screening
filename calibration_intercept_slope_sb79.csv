@@ -1,0 +1,9 @@
+Model,Train -> Test,Cal. intercept,Cal. slope
+Logistic regression,Urban -> Urban (home),"0.179 [-0.037, 0.356]","0.904 [0.743, 1.069]"
+Gradient boosting,Urban -> Urban (home),"0.185 [-0.014, 0.363]","0.716 [0.590, 0.847]"
+Logistic regression,Rural -> Rural (home),"-0.127 [-0.244, 0.011]","0.895 [0.776, 1.013]"
+Gradient boosting,Rural -> Rural (home),"-0.095 [-0.221, 0.048]","0.751 [0.664, 0.837]"
+Logistic regression,Urban -> Rural (transfer),"-0.027 [-0.160, 0.090]","0.888 [0.779, 1.003]"
+Gradient boosting,Urban -> Rural (transfer),"-0.047 [-0.182, 0.074]","0.753 [0.667, 0.843]"
+Logistic regression,Rural -> Urban (transfer),"0.044 [-0.150, 0.271]","0.889 [0.730, 1.031]"
+Gradient boosting,Rural -> Urban (transfer),"0.133 [-0.072, 0.357]","0.715 [0.590, 0.830]"

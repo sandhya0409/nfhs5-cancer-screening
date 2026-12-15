@@ -1,0 +1,21 @@
+Model,Setting,Wealth,Women,Screened (n),Observed %,Predicted %,Pred/obs,Pred/obs 95% CI,Screened women flagged %,ROC-AUC within group
+Logistic regression,Rural -> Rural (home),Poorest,21035,150,0.8665,0.9875,1.1397,"[0.91, 1.43]",33.8715,0.7431
+Logistic regression,Rural -> Rural (home),Poorer,20797,219,1.4885,1.6365,1.0994,"[0.93, 1.35]",61.9091,0.7596
+Logistic regression,Rural -> Rural (home),Middle,17627,287,1.8587,2.2406,1.2055,"[1.01, 1.42]",68.4426,0.7586
+Logistic regression,Rural -> Rural (home),Richer,12759,254,2.5122,2.4174,0.9623,"[0.80, 1.17]",78.1241,0.7702
+Logistic regression,Rural -> Rural (home),Richest,6900,111,1.8793,2.6504,1.4103,"[1.12, 1.90]",79.5018,0.7262
+Gradient boosting,Rural -> Rural (home),Poorest,21035,150,0.8665,0.9824,1.1337,"[0.91, 1.43]",31.8837,0.7403
+Gradient boosting,Rural -> Rural (home),Poorer,20797,219,1.4885,1.6544,1.1115,"[0.94, 1.36]",62.8636,0.7594
+Gradient boosting,Rural -> Rural (home),Middle,17627,287,1.8587,2.1577,1.1609,"[0.97, 1.38]",68.1095,0.7591
+Gradient boosting,Rural -> Rural (home),Richer,12759,254,2.5122,2.2433,0.893,"[0.74, 1.10]",70.5461,0.7603
+Gradient boosting,Rural -> Rural (home),Richest,6900,111,1.8793,2.5129,1.3372,"[1.05, 1.76]",61.7762,0.706
+Logistic regression,Urban -> Rural (transfer),Poorest,21035,150,0.8665,0.8481,0.9788,"[0.78, 1.24]",28.6962,0.7499
+Logistic regression,Urban -> Rural (transfer),Poorer,20797,219,1.4885,1.3057,0.8772,"[0.74, 1.08]",51.5386,0.7556
+Logistic regression,Urban -> Rural (transfer),Middle,17627,287,1.8587,2.3723,1.2763,"[1.07, 1.51]",75.5891,0.7678
+Logistic regression,Urban -> Rural (transfer),Richer,12759,254,2.5122,2.0972,0.8348,"[0.69, 1.01]",76.978,0.768
+Logistic regression,Urban -> Rural (transfer),Richest,6900,111,1.8793,2.41,1.2824,"[1.01, 1.74]",81.6627,0.7319
+Gradient boosting,Urban -> Rural (transfer),Poorest,21035,150,0.8665,0.8759,1.0109,"[0.80, 1.25]",23.4426,0.7055
+Gradient boosting,Urban -> Rural (transfer),Poorer,20797,219,1.4885,1.3698,0.9202,"[0.77, 1.12]",55.6946,0.75
+Gradient boosting,Urban -> Rural (transfer),Middle,17627,287,1.8587,2.4344,1.3098,"[1.10, 1.58]",67.446,0.7554
+Gradient boosting,Urban -> Rural (transfer),Richer,12759,254,2.5122,2.057,0.8188,"[0.67, 1.00]",70.8964,0.7675
+Gradient boosting,Urban -> Rural (transfer),Richest,6900,111,1.8793,2.4053,1.2799,"[1.00, 1.76]",80.0984,0.7578
